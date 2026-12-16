@@ -1,12 +1,11 @@
 {
   "name": "studentmanagementapi",
   "version": "1.0.0",
-  "description": "",
+  "description": "Student Management REST API",
   "main": "server.js",
   "scripts": {
-  "start": "node server.js",
-  "build": "npm rebuild sqlite3"
-  }
+    "start": "node server.js"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
