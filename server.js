@@ -1,6 +1,6 @@
 const express = require("express");
 const cors = require("cors");
-const db = require("./Database");
+const db = require("./database");
 
 const app = express();
 
