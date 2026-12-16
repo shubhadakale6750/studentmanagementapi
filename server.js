@@ -173,11 +173,7 @@ app.delete("/students/:id", (req, res) => {
 });
 
 // Start server
-const PORT = process.env.PORT || 3000;
-
-app.listen(PORT, () => {
-    console.log(`Server running at http://localhost:${PORT}`);
-});
+module.exports = app;
 
 // Error handling middleware
 app.use((err, req, res, next) => {
